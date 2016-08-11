@@ -6,6 +6,7 @@
 
 ### Release 1.1 - Available
 * Move ui to panels
+* Bug fixes
 
 ### Future Release
 * Auto saving blend file - 75%
