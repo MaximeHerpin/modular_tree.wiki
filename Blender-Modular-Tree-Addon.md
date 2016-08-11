@@ -1,6 +1,4 @@
-# Blender Modular Tree Addon
-
-## Installation Instructions
+# Installation Instructions
 
 * Click on the green **"Clone or download"** button on the main page
 * Select **"Download ZIP"**
@@ -13,7 +11,7 @@
 
 Your done! Go to *Tools > Tree > Make Tree* to begin forging trees!
 
-## Roadmap
+# Roadmap
 
 ### Release 1.0
 * Add presets - 100%
