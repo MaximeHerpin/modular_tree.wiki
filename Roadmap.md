@@ -4,8 +4,8 @@
 * Update tree operator
 * UI moved to a panel in tool shelf
 
-### Release 1.1
-* Move ui to panels - 95%
+### Release 1.1 - Available
+* Move ui to panels
 
 ### Future Release
 * Auto saving blend file - 75%
