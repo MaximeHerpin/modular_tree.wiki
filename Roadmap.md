@@ -3,8 +3,8 @@
 * Obstacle/Material selection box - 100%
 
 ### Release 1.1
-* Move ui to panels - 95%, scheduled for release 1.1
-* Update tree operator - 85%, scheduled for release 1.1
+* Move ui to panels - 95%
+* Update tree operator - 85%
 
 ### Future Release
 * Auto saving blend file - 75%
