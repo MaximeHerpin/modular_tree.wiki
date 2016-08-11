@@ -1,10 +1,10 @@
 ### Release 1.0
 * Add presets - 100%
 * Obstacle/Material selection box - 100%
+* Update tree operator - 100%
 
 ### Release 1.1
 * Move ui to panels - 95%
-* Update tree operator - 85%
 
 ### Future Release
 * Auto saving blend file - 75%
