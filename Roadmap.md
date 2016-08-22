@@ -8,6 +8,13 @@
 * Move ui to panels
 * Bug fixes
 
+### Release 1.2 - Available
+* Internal code cleanup
+
+### Release 1.3 - Available
+* Make twigs button
+* Only add seams (don't unwrap) capability
+
 ### Future Release
 * Auto saving blend file - 75%
 * Progress display in console - 25%
