@@ -19,7 +19,7 @@
 * Added progress printouts
 * Added cool ascii art logo :)
 
-### Release 2.0 - 50%
+### Release 2.0 - 75%
 * Unwrapping only large branches - 90%
 * Auto saving blend file - DONE
 
