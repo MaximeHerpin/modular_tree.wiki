@@ -19,7 +19,9 @@
 * Added progress printouts - 100%
 * Added cool ascii art logo :)
 
-### Future Release
+### Release 1.5 - TBD
+* Unwrapping only large branches - 0%
 * Auto saving blend file - 75%
-* Progress display in console - 25%
+
+### Future Release
 * Batch tree generation - 10%
