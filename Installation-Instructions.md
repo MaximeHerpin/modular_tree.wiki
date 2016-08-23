@@ -1,4 +1,4 @@
-* Click on the green **"Clone or download"** button on the main page
+* Click on the green **"Clone or download"** button on the [main page](https://github.com/MaximeHerpin/Blender-Modular-tree-addon)
 * Select **"Download ZIP"**
 * Unpack the zip once it is in your downloads folder
 * Open Blender's addon user preferences (*File > User Preferences > Add-ons*)
