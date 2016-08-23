@@ -23,7 +23,9 @@
 * Unwrapping only large branches
 * Auto saving blend file
 
+### Release 2.0 - Available
+* Built-in Presets - Functionality done
+
 ### Future Releases
 * Batch tree generation - 10%
-* Built-in Presets? - 0%
 * Twig in particle system support - 0%
