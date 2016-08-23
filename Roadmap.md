@@ -19,9 +19,11 @@
 * Added progress printouts
 * Added cool ascii art logo :)
 
-### Release 2.0 - 100%
-* Unwrapping only large branches - DONE
-* Auto saving blend file - DONE
+### Release 2.0 - Available
+* Unwrapping only large branches
+* Auto saving blend file
 
 ### Future Releases
 * Batch tree generation - 10%
+* Built-in Presets? - 0%
+* Twig in particle system support - 0%
