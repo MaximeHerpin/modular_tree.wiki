@@ -23,7 +23,7 @@
 * Unwrapping only large branches
 * Auto saving blend file
 
-### Release 2.0 - Available
+### Release 2.1 - Available
 * Built-in Presets - Functionality done
 
 ### Future Releases
