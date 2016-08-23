@@ -13,7 +13,11 @@
 
 ### Release 1.3 - Available
 * Make twigs button
-* Only add seams (don't unwrap) capability
+* Only add seams (don't unwrap) capability as per user request
+
+### Release 1.4 - TBD
+* Added progress printouts - 100%
+* Added cool ascii art logo :)
 
 ### Future Release
 * Auto saving blend file - 75%
