@@ -15,11 +15,11 @@
 * Make twigs button
 * Only add seams (don't unwrap) capability as per user request
 
-### Release 1.4 - 90%
-* Added progress printouts - 100%
+### Release 1.4 - Available
+* Added progress printouts
 * Added cool ascii art logo :)
 
-### Release 2.0 - 25%
+### Release 2.0 - 35%
 * Unwrapping only large branches - 0%
-* Auto saving blend file - 75%
+* Auto saving blend file - DONE
 * Batch tree generation - 10%
