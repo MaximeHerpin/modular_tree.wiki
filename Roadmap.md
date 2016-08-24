@@ -26,8 +26,8 @@
 ### Release 2.1 - Available
 * Built-in Presets - Functionality done
 
-### Release 2.2 - 95%
-* Batch tree generation - 95%
+### Release 2.2 - Available
+* Batch tree generation
 
 ### Future Releases
 * Built-in Presets
