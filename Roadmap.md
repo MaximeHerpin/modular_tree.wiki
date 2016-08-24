@@ -26,7 +26,9 @@
 ### Release 2.1 - Available
 * Built-in Presets - Functionality done
 
+### Release 2.2 - 95%
+* Batch tree generation - 95%
+
 ### Future Releases
-* Batch tree generation - 10%
 * Built-in Presets
 * Twig in particle system support - 0%
