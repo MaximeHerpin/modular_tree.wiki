@@ -32,4 +32,4 @@
 ### Future Releases
 * Built-in Presets - 0%
 * Twig in particle system support - 0%
-* Surprise Me button (random settings) as per user request : )
+* Surprise Me button (random settings) as per user request - 0%
