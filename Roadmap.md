@@ -31,11 +31,13 @@
 
 ### Release 2.3 - IN PROGRESS
 * Fade in vertex group to mask uvs/generated coords. - DONE
+* Moved to a zip add-on - 95%
+* Built-in Presets (more to be added in the future) - 95%
 
 ### Future Releases
-* Built-in Presets - 0%
 * Twig in particle system support - 0%
-* Surprise Me button (random settings) as per user request - 0%
 * Different leaf shapes for twig - 0%
 * Add default wind animations - 0%
-* Curve for radius decrease - 0%
+* Curve for radius decrease? - 0%
+
+(I don't know if this is possible yet...I couldn't figure out a way to add a curve in Blender, but I asked this question [here](http://blender.stackexchange.com/questions/61618/add-a-custom-curve-mapping-property-for-an-add-on))
