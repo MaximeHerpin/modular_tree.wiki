@@ -29,7 +29,7 @@
 ### Release 2.2 - Available
 * Batch tree generation
 
-### Release 2.3 - Available
+### Release 2.3 - IN PROGRESS
 * Fade in vertex group to mask uvs/generated coords. - DONE
 
 ### Future Releases
