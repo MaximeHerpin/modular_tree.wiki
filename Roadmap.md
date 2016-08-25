@@ -30,7 +30,7 @@
 * Batch tree generation
 
 ### Future Releases
-* Fade in vertex group to mask uvs/generated coords. - 0%
+* Fade in vertex group to mask uvs/generated coords. - 100%
 * Disable uv generation for twigs - 0%
 * Update material generation for new uv/generated coords. mask - 0%
 * Built-in Presets - 0%
