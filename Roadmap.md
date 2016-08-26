@@ -29,11 +29,11 @@
 ### Release 2.2 - Available
 * Batch tree generation
 
-### Release 2.3 - IN PROGRESS
-* Fade in vertex group to mask uvs/generated coords. - DONE
-* Moved to a zip add-on - DONE
-* Built-in Presets (more to be added in the future) - DONE
-* Add default wind animations - DONE
+### Release 2.3 - Available
+* Fade in vertex group to mask uvs/generated coords.
+* Moved to a zip add-on
+* Built-in Presets (more to be added in the future)
+* Add default wind animations (with displace modifier)
 
 ### Future Releases
 * Twig in particle system support - 0%
