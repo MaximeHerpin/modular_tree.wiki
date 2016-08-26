@@ -8,10 +8,12 @@
      ========================================================================
 
 
-### Welcome to the Blender-Modular-tree-addon wiki!
+### Welcome to the Modular Tree add-on wiki!
 
-[Download the latest release](https://github.com/MaximeHerpin/Blender-Modular-tree-addon)
+[Download the latest release](https://github.com/MaximeHerpin/modular_tree)
 
-[See the feature roadmap](https://github.com/MaximeHerpin/Blender-Modular-tree-addon/wiki/Roadmap)
+[See the feature roadmap](https://github.com/MaximeHerpin/modular_tree/wiki/Roadmap)
 
-[Read the installation instructions](https://github.com/MaximeHerpin/Blender-Modular-tree-addon/wiki/Installation-Instructions)
+[Read the installation instructions](https://github.com/MaximeHerpin/modular_tree/wiki/Installation-Instructions)
+
+[Documentation](https://github.com/MaximeHerpin/modular_tree/wiki/Documentation)
