@@ -1,5 +1,14 @@
-# **Create Roots**
+# **Batch Tree Generation**
 todo
 
-# **Create Roots**
+# **Tree Number**
+todo
+
+# **Radius Randomness**
+todo
+
+# **Group**
+todo
+
+# **Grid Size**
 todo
