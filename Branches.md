@@ -74,17 +74,17 @@ This is best explained through a demo. Each successive branch is offset in a clo
 * The strength of the gravity effect
 
 ### Details
-This is used in conjunction with the start and end iteration settings to control the effect of gravity on the tree.
+This is used in conjunction with the start and end iteration settings to control the effect of gravity on the tree. Keep in mind that the values for this are sort of backwards: (-) values will push the branches up towards the sky, while (+) values pull the branches to the ground. A value of 0 essentially disables the effect, but setting the start and end iterations (explained below) to 0 is a slightly faster way to disable gravity altogether.
 
 ![tree demo](https://cloud.githubusercontent.com/assets/20780097/18030653/f590e572-6c8b-11e6-9ab6-55e764124a78.png)
 
 From left to right: -10, -5, -2, 0, 2, 5, 10
 
 # **Gravity Start Iteration**
-todo
+* The first branch iteration on which to apply the gravity effect
 
 # **Gravity End Iteration**
-todo
+* The first branch iteration on which to apply the gravity effect
 
 # **Obstacle**
 todo
