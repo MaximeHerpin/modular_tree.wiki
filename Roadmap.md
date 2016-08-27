@@ -39,7 +39,7 @@
 * Check for updates function
 * New presets
 * Documentation links (Not all of the docs are filled in yet, but they will be soon. Just right click on any setting or button and select "Online Manual")
-* Several big bug fixes
+* Several major bug fixes
 
 ### Future Releases
 * Twig in particle system support - 0%
