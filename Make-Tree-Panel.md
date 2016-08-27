@@ -10,17 +10,17 @@
 Currently the object to be *updated* is simply deleted and replaced with a new one. In future releases, actually *updating* the object may be possible (only changing what **must** be changed). This means that, currently, any modifiers, constraints, etc. will be removed as well.
 
 # Seed
-* todo
+* Random seed to use when generating or updating tree
 
 # Branch Iterations
 * todo
 * Warning! This value greatly increases how long Modular Tree takes to generate tree
 
 # Radius
-* todo
+* Initial radius of the trunk and branches
 
 # Create UV Seams
-* todo
+* Create default uv seams when generating or updating tree
 
 # Last Unwrapped Iteration
 * todo
