@@ -1,6 +1,6 @@
 # Make Tree 
-* Builds a new tree using current settings.
-* Warning! Depending on your settings this may take awhile.
+* Builds a new tree using current settings
+* Warning! Depending on your settings this may take awhile
 
 # Update Tree
 * Updates selected object with current settings if it is a tree
