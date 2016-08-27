@@ -35,7 +35,7 @@
 * Built-in Presets (more to be added in the future)
 * Add default wind animations (with displace modifier)
 
-### Release 2.4 - 95%
+### Release 2.4 - Available
 * Check for updates function
 * New presets
 * Documentation links (Not all of the docs are filled in yet, but they will be soon. Just right click on any setting or button and select "Online Manual")
