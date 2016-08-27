@@ -17,10 +17,23 @@ From left to right: 0.02, 0.05, 0.08, 0.12, 0.15, 0.2, 0.25
 From left to right: 0.05, 0.1, 0.15, 0.25, 0.45, 0.65, 1
 
 # **Branch Variations**
-todo
+* Roughness of branch shape
+
+### Details
+![demo trees](https://cloud.githubusercontent.com/assets/20780097/18029012/1ee01650-6c5a-11e6-93f0-fd981769d32b.png)
+
+From left to right: 0, 0.2, 0.4, 0.6, 0.8, 1, 1.2
 
 # **Split Probability**
-todo
+* The chance that a branch will fork
+
+### Details
+
+Be careful, this is very sensitive, and as you can see from the demo, the polygon count can go up fast.
+
+![demo trees](https://cloud.githubusercontent.com/assets/20780097/18029029/d4c47c54-6c5a-11e6-810f-d38fd1d461af.png)
+
+From left to right: 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4
 
 # **Split Angle**
 todo
