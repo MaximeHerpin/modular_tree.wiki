@@ -13,5 +13,8 @@
 # **Preset File**
 * The preset file to install with the install preset button
 
+### Details
+Make sure that when you are selecting the file path with the file browser button, you have relative paths disabled!
+
 # **Install Preset**
 * Install the preset file (above) as a preset
