@@ -29,7 +29,7 @@ From left to right: 0, 0.2, 0.4, 0.6, 0.8, 1, 1.2
 
 ### Details
 
-Be careful, this is very sensitive, and as you can see from the demo, the polygon count can go up fast.
+Be careful, this is very sensitive, and as you can see from the demo, the polygon count can go up fast. Note that this is only for branches as the number of branches that split off of the trunk remain the same. The *trunk split probability* controls branches splitting from the trunk.
 
 ![demo trees](https://cloud.githubusercontent.com/assets/20780097/18029029/d4c47c54-6c5a-11e6-810f-d38fd1d461af.png)
 
