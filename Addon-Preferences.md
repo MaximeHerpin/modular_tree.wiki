@@ -1,17 +1,17 @@
 # **Save .blend File**
-todo
+* Always save .blend file before executing time-consuming operations
 
 # **Save Images**
-todo
+* Always save images before executing time-consuming operations
 
 # **Save Texts**
-todo
+* Always save (external) texts before executing time-consuming operations
 
 # **Check for Updates**
-todo
+* Checks for updates to master (official releases), will display an "error" to bring the info right to the cursor's position
 
 # **Preset File**
-todo
+* The preset file to install with the install preset button
 
 # **Install Preset**
-todo
+* Install the preset file (above) as a preset
