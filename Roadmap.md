@@ -41,6 +41,9 @@
 * Documentation links (Not all of the docs are filled in yet, but they will be soon. Just right click on any setting or button and select "Online Manual")
 * Several major bug fixes
 
+### Release 2.5 - 0%
+* [Move props to a property group](https://github.com/MaximeHerpin/modular_tree/issues/92)
+
 ### Future Releases
 * Twig in particle system support - 0%
 * Pruning - 0%
