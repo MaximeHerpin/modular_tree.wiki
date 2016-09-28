@@ -45,6 +45,8 @@
 * [Move props to a property group](https://github.com/MaximeHerpin/modular_tree/issues/92)
 
 ### Future Releases
+* Logging (easily export to a file for the user to upload for bug tracking) - 0%
+* Export mtp presets - 0%
 * Twig in particle system support - 0%
 * Pruning - 0%
 * Different leaf shapes for twig (I think moving to a pre-modeled mode here would be better than adding more functionality that would clutter up the tree engine. It would also allow for more variation/detail. We can call on the artists to try to make a nice suite of them...need to make sure they release it under the correct license though!)
