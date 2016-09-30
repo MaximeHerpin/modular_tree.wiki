@@ -41,8 +41,11 @@
 * Documentation links (Not all of the docs are filled in yet, but they will be soon. Just right click on any setting or button and select "Online Manual")
 * Several major bug fixes
 
-### Release 2.5 - 0%
+### Release 2.5 - Available
 * [Move props to a property group](https://github.com/MaximeHerpin/modular_tree/issues/92)
+
+### Release 2.6 - Available
+* Major bug fixes
 
 ### Future Releases
 * Logging (easily export to a file for the user to upload for bug tracking) - 0%
