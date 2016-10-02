@@ -47,6 +47,9 @@
 ### Release 2.6 - Available
 * Major bug fixes
 
+### Release 2.7 - Available
+* Major bug fixes
+
 ### Future Releases
 * Logging (easily export to a file for the user to upload for bug tracking) - 0%
 * Export mtp presets - 0%
