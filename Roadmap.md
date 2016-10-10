@@ -51,6 +51,7 @@
 * Major bug fixes
 
 ### Future Releases
+* New [update module](https://github.com/CGCookie/blender-addon-updater) implementation
 * Logging (easily export to a file for the user to upload for bug tracking) - 0%
 * Export mtp presets - 0%
 * Twig in particle system support - 0%
