@@ -60,5 +60,5 @@
 * Curve for radius decrease? (I don't know if this is possible yet...I couldn't figure out a way to add a curve in Blender, but I asked this question [here](http://blender.stackexchange.com/questions/61618/add-a-custom-curve-mapping-property-for-an-add-on))
 * If this curves problem is solved, then a lot of parameters could be driven by curves, such as branching probability, gravity, split angle and branch variation - 0%
 * Force field effect (for point force and wind) - 90%
-* Draw trunk with grease pencil - 0%
+* Draw trunk with grease pencil - 95%
 * Better leaf orientation - 0%
