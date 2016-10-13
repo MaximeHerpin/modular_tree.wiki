@@ -63,4 +63,4 @@
 
 > git remote rm remote_name
 
-> Removes a remote
+* Removes a remote
