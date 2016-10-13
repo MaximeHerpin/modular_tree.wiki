@@ -23,3 +23,5 @@
 ### Developer pages
 
 [Fix merge conflict](https://github.com/MaximeHerpin/modular_tree/wiki/Fixing-Merge-Conflicts)
+
+[Git tools](https://github.com/MaximeHerpin/modular_tree/wiki/Git-Tools)
