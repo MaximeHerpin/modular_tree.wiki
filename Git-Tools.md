@@ -1,3 +1,5 @@
+[See the docs for more information](https://git-scm.com/doc)
+
 ## Miscellaneous
 
 > git commit
