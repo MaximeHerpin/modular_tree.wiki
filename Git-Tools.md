@@ -66,3 +66,5 @@
 > git remote rm remote_name
 
 * Removes a remote
+
+[See this for setting up ssh](https://help.github.com/articles/generating-an-ssh-key/)
