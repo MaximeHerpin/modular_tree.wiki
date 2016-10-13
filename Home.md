@@ -17,3 +17,9 @@
 [Read the installation instructions](https://github.com/MaximeHerpin/modular_tree/wiki/Installation-Instructions)
 
 [Documentation](https://github.com/MaximeHerpin/modular_tree/wiki/Documentation)
+
+***
+
+### Developer pages
+
+[Fix merge conflict](https://github.com/MaximeHerpin/modular_tree/wiki/Fixing-Merge-Conflicts)
