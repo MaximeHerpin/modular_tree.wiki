@@ -35,6 +35,10 @@
 
 * Sets the current branch to track to the remote branch "remote_name/branch_name"
 
+> git branch -a
+
+* Shows the complete list of branches (including those on the remotes)
+
 ## Git Remote
 
 > git remote
@@ -45,3 +49,18 @@
 
  * Displays a list of configured remotes with the URL each is linked to
 
+> git remote add remote_name remote_URL
+
+* Matches a git remote with the name "remote_name" to the URL to act as a shortcut
+
+> git remote show remote_name
+
+* Shows helpful information about a remote
+
+> git remote rename old_name new_name
+
+* Renames a remote
+
+> git remote rm remote_name
+
+> Removes a remote
