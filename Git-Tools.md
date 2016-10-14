@@ -11,6 +11,10 @@
 * Stages the file(s) to include in commit
 * This can be done on multiple files at once (or use the ".")
 
+> git blame -L line_start, line_end some_file.extension
+
+* Shows the last commit that made changes to the lines in the specified range.
+
 ## Git Branch
 
 > git branch
