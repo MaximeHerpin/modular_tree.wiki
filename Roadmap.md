@@ -61,7 +61,7 @@
 * Logging (easily export to a file for the user to upload for bug tracking) - 0%
 * Export mtp presets - 0%
 * Twig in particle system support - 0%
-* Pruning - 0%
+* Pruning - 90%
 * Different leaf shapes for twig (I think moving to a pre-modeled mode here would be better than adding more functionality that would clutter up the tree engine. It would also allow for more variation/detail. We can call on the artists to try to make a nice suite of them...need to make sure they release it under the correct license though!)
 * Curve for radius decrease? (I don't know if this is possible yet...I couldn't figure out a way to add a curve in Blender, but I asked this question [here](http://blender.stackexchange.com/questions/61618/add-a-custom-curve-mapping-property-for-an-add-on))
 * If this curves problem could be solved cleanly, then a lot of parameters could be driven by curves, such as branching probability, gravity, split angle and branch variation - 0%
