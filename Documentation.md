@@ -16,4 +16,4 @@
 
 ### [Wind Animation](https://github.com/MaximeHerpin/modular_tree/wiki/Wind-Animation)
 
-### [User Preferences](https://github.com/MaximeHerpin/modular_tree/wiki/User-Preferences)
+### [Add-on Preferences](https://github.com/MaximeHerpin/modular_tree/wiki/Addon-Preferences)
