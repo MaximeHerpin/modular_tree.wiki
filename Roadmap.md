@@ -56,6 +56,7 @@
 * Custom icons
 * Improved twig creation and particle system configuration
 * Force field effect (for point force and wind)
+* Rewriting of the unwrapping system
 
 ### Future Releases
 * Logging (easily export to a file for the user to upload for bug tracking) - 0%
