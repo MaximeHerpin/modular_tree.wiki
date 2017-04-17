@@ -67,3 +67,4 @@
 * Curve for radius decrease? (I don't know if this is possible yet...I couldn't figure out a way to add a curve in Blender, but I asked this question [here](http://blender.stackexchange.com/questions/61618/add-a-custom-curve-mapping-property-for-an-add-on))
 * If this curves problem could be solved cleanly, then a lot of parameters could be driven by curves, such as branching probability, gravity, split angle and branch variation - 0%
 * Better leaf orientation - 0%
+* Node based workflow - 10%
