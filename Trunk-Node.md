@@ -1,0 +1,1 @@
+The Trunk node creates the trunk of the tree.
