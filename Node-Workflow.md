@@ -11,6 +11,7 @@ The number of settings to tweak in order to get the perfect tree can be overwhel
 ## Output Nodes
 
 * ### [Tree Output Node](https://github.com/MaximeHerpin/modular_tree/wiki/Tree-Output-Node)
+* ### [Twig Node](https://github.com/MaximeHerpin/modular_tree/wiki/Twig-Node)
 
 ## Input Node
 
