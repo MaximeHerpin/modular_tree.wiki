@@ -1,1 +1,0 @@
-[Node workflow](https://github.com/MaximeHerpin/modular_tree/wiki/Node-Workflow)
