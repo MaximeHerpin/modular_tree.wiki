@@ -9,3 +9,6 @@
         * [Twig Node](https://github.com/MaximeHerpin/modular_tree/wiki/Twig-Node)
     * ### Input
         * [Curve mapping Node](https://github.com/MaximeHerpin/modular_tree/wiki/Curve-Mapping-Node)
+
+    * ### Modifiers
+        * [Force Node](https://github.com/MaximeHerpin/modular_tree/wiki/Forces-Node)
