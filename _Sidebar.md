@@ -1,4 +1,4 @@
-* # [Home](https://github.com/MaximeHerpin/modular_tree/)
+* # [Home](https://github.com/MaximeHerpin/modular_tree/wiki)
 * ## [Node worflow](https://github.com/MaximeHerpin/modular_tree/wiki/Node-Workflow)
     * ### Tree Nodes
         * [Roots Node](https://github.com/MaximeHerpin/modular_tree/wiki/Roots-Node)
