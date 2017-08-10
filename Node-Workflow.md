@@ -2,6 +2,7 @@ The number of settings to tweak in order to get the perfect tree can be overwhel
 
 ## Nodes
 ### [Roots node](https://github.com/MaximeHerpin/modular_tree/wiki/Roots-Node)
+### [Trunk Node](https://github.com/MaximeHerpin/modular_tree/wiki/Trunk-Node)
 
 ##  Activating the Node Workflow
 
