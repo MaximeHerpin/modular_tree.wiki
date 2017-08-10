@@ -6,5 +6,6 @@
         * [Branches Node](https://github.com/MaximeHerpin/modular_tree/wiki/Branches-Node)
     * ### Outputs
         * [Tree output Node](https://github.com/MaximeHerpin/modular_tree/wiki/Tree-Output-Node)
+        * [Twig Node](https://github.com/MaximeHerpin/modular_tree/wiki/Twig-Node)
     * ### Input
         * [Curve mapping Node](https://github.com/MaximeHerpin/modular_tree/wiki/Curve-Mapping-Node)
