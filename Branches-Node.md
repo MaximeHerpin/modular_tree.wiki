@@ -18,4 +18,4 @@ The branches Node creates the branches of the tree.
 
 ## Output
 
-* **Tree output -** That means the next node must be a
+* **Tree output -** That means the next node must be a [Tree Output Node](https://github.com/MaximeHerpin/modular_tree/wiki/Tree-Output-Node)
