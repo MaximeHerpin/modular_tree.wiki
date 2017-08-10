@@ -7,9 +7,14 @@ The number of settings to tweak in order to get the perfect tree can be overwhel
 * ### [Roots node](https://github.com/MaximeHerpin/modular_tree/wiki/Roots-Node)
 * ### [Trunk Node](https://github.com/MaximeHerpin/modular_tree/wiki/Trunk-Node)
 * ### [Branches Node](https://github.com/MaximeHerpin/modular_tree/wiki/Branches-Node)
+
+## Output Nodes
+
 * ### [Tree Output Node](https://github.com/MaximeHerpin/modular_tree/wiki/Tree-Output-Node)
 
 ## Input Node
+
+* ### [Curve Mapping](https://github.com/MaximeHerpin/modular_tree/wiki/Curve-Mapping-Node)
 
 ***
 
