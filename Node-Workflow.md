@@ -1,10 +1,15 @@
 The number of settings to tweak in order to get the perfect tree can be overwhelming and not very intuitive. The node workflow follows a more natural process, and allows a lot more control.
 
-## Nodes
+# Nodes
+
+## Tree Nodes
+
 * ### [Roots node](https://github.com/MaximeHerpin/modular_tree/wiki/Roots-Node)
 * ### [Trunk Node](https://github.com/MaximeHerpin/modular_tree/wiki/Trunk-Node)
 * ### [Branches Node](https://github.com/MaximeHerpin/modular_tree/wiki/Branches-Node)
 * ### [Tree Output Node](https://github.com/MaximeHerpin/modular_tree/wiki/Tree-Output-Node)
+
+## Input Node
 
 ***
 
