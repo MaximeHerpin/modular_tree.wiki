@@ -17,4 +17,4 @@ The Trunk node creates the trunk of the tree.
 
 ## Output
 
-* **Branches output -** That means the next node must be a 
+* **Branches output -** That means the next node must be a [ Branches Node](https://github.com/MaximeHerpin/modular_tree/wiki/Branches-Node).
