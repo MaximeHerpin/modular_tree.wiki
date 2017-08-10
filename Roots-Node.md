@@ -1,7 +1,7 @@
 Every respectable tree starts with roots, and the Roots node is mandatory in your tree. It is located in the **tree node** category when you add a new node.
 
 
-![Roots Node](https://user-images.githubusercontent.com/15239308/29165920-ce6e9192-7dc4-11e7-81a6-0a9d84843ccf.JPG)
+![Roots Node](https://user-images.githubusercontent.com/15239308/29166393-795c99fe-7dc6-11e7-9c0a-ab3dc30d164a.PNG)
 
 
 * **Iteration control -**  The number of iterations of the roots.
