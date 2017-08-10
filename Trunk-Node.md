@@ -10,7 +10,7 @@ The Trunk node creates the trunk of the tree.
 * **radius -** is the radius of the beginning of the trunk.
 * **trunk iterations -** is the number of iterations for which the trunk will grow.
 * **trunk end -** is the last iteration for which the **preserve trunk** option will have an effect.
-* **Trunk -** is supposed to be connected to the **Trunk** output of the **Roots Node**.
+* **Trunk -** is supposed to be connected to the **Trunk** output of the [Roots Node](https://github.com/MaximeHerpin/modular_tree/wiki/Roots-Node).
 * **Trunk length -** the length of the trunk at each iteration.
 * **randomness -** the variations in the directions of the trunk.
 * **radius decrease -** the factor by which the radius of the trunk is multiplied at each iteration. When 1, the trunk has a constant radius, and the lesser this value is, the faster the radius decreases.
