@@ -12,3 +12,5 @@
 
     * ### Modifiers
         * [Force Node](https://github.com/MaximeHerpin/modular_tree/wiki/Forces-Node)
+        * [Obstacle Node](https://github.com/MaximeHerpin/modular_tree/wiki/Obstacle-Node)
+
