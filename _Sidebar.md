@@ -14,4 +14,5 @@
         * [Force Node](https://github.com/MaximeHerpin/modular_tree/wiki/Forces-Node)
         * [Obstacle Node](https://github.com/MaximeHerpin/modular_tree/wiki/Obstacle-Node)
         * [Particles Node](https://github.com/MaximeHerpin/modular_tree/wiki/Particles-Node)
+        * [Pruning Node](https://github.com/MaximeHerpin/modular_tree/wiki/Pruning-Node)
 
