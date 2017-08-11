@@ -5,7 +5,7 @@ This node applies gravity and force fields to the tree.
 ## Inputs
 
 * **use force fields -** when toogled, point force and wind fields will apply on the tree.
-* **Tree -** This input must be connected to a [Branches Node](https://github.com/MaximeHerpin/modular_tree/wiki/Branches-Node)
+* **Tree -** this input must be connected to a [Branches Node](https://github.com/MaximeHerpin/modular_tree/wiki/Branches-Node)
 * **gravity strength -** the strength of gravity.
 * **point force strength -** the strength of point force fields.
 * **wind strength -** the strength of wind force fields.
