@@ -17,6 +17,17 @@ The number of settings to tweak in order to get the perfect tree can be overwhel
 
 * ### [Curve Mapping](https://github.com/MaximeHerpin/modular_tree/wiki/Curve-Mapping-Node)
 
+## Modifiers Nodes
+* ### [Force Node](https://github.com/MaximeHerpin/modular_tree/wiki/Forces-Node)
+* ### [Obstacle Node](https://github.com/MaximeHerpin/modular_tree/wiki/Obstacle-Node)
+* ### [Particles Node](https://github.com/MaximeHerpin/modular_tree/wiki/Particles-Node)
+* ### [Pruning Node](https://github.com/MaximeHerpin/modular_tree/wiki/Pruning-Node)
+* ### [Armature Node](https://github.com/MaximeHerpin/modular_tree/wiki/Armature-Node)
+
+
+
+
+
 ***
 
 ##  Activating the Node Workflow
