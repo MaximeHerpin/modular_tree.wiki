@@ -58,13 +58,22 @@
 * Force field effect (for point force and wind)
 * Rewriting of the unwrapping system
 
-### Future Releases
-* Logging (easily export to a file for the user to upload for bug tracking) - 0%
-* Export mtp presets - 0%
-* Twig in particle system support - 100%
-* Pruning - 100%
-* Different leaf shapes for twig (I think moving to a pre-modeled mode here would be better than adding more functionality that would clutter up the tree engine. It would also allow for more variation/detail. We can call on the artists to try to make a nice suite of them...need to make sure they release it under the correct license though!)
-* Curve for radius decrease? (I don't know if this is possible yet...I couldn't figure out a way to add a curve in Blender, but I asked this question [here](http://blender.stackexchange.com/questions/61618/add-a-custom-curve-mapping-property-for-an-add-on)) - Done
-* If this curves problem could be solved cleanly, then a lot of parameters could be driven by curves, such as branching probability, gravity, split angle and branch variation - 100%
-* Better leaf orientation - 0%
-* Node based workflow - 100%
+### Release 3.0 - Soon
+#### Addon entirely rewritten. The Workflow is different, the trees are entirely generated in the node editor, and the nodes can be stacked to have much more control.
+* (100%) Draw trunk, and branches with grease pencil
+* (100%) The "modules" are now generated with a square base that can be subdivided according to the branch radius
+* (100%) Trunk node: generate basic trunk
+* (100%) Grease pencil node: generate trunk and branches following the gp strokes
+* (100%) Split node: add forks on branches, that can be grown.
+* (100%) Grow node: make branches grow for a number of iterations, or until a certain radius is reached
+* (100%) Armature: An armature can be generated to animate the tree
+* (90%) Fast wind: One fast method that uses curves modifiers to simulate wind
+* (90%) Physical wind: physical simulation of wind
+* (100%) Preview mode: build the tree with curves, which can allow real time tweaking
+* (100%) Final mode: build tree with geometry, the tree is subdivided according to each branch's radius
+* (100%) particle system emitter generation: Same as before, an emitter is created for believable leaves placement
+* (0%) twig creation: node (or operator ?) for twig and leaves creation, that can be used in the tree particle system
+* (0%) material: updating the material system of the previous versions
+
+
+* #### Fast: The tree generation is now more than 10x faster !
