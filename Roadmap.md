@@ -6,6 +6,7 @@
 * (100%) Grease pencil node: generate trunk and branches following the gp strokes
 * (100%) Split node: add forks on branches, that can be grown.
 * (100%) Grow node: make branches grow for a number of iterations, or until a certain radius is reached
+* (100%) The grow node comes with pruning, which allows to reduce the density of branches, and parameters to adjust the shape of the tree
 * (100%) Armature: An armature can be generated to animate the tree
 * (90%) Fast wind: Fast method that uses curves modifiers to simulate wind
 * (90%) Physical wind: physical simulation of wind
