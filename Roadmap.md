@@ -67,7 +67,7 @@
 * (100%) Split node: add forks on branches, that can be grown.
 * (100%) Grow node: make branches grow for a number of iterations, or until a certain radius is reached
 * (100%) Armature: An armature can be generated to animate the tree
-* (90%) Fast wind: One fast method that uses curves modifiers to simulate wind
+* (90%) Fast wind: Fast method that uses curves modifiers to simulate wind
 * (90%) Physical wind: physical simulation of wind
 * (100%) Preview mode: build the tree with curves, which can allow real time tweaking
 * (100%) Final mode: build tree with geometry, the tree is subdivided according to each branch's radius
