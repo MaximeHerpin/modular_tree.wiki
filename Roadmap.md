@@ -14,7 +14,7 @@
 * (100%) Final mode: build tree with geometry, the tree is subdivided according to each branch's radius
 * (100%) particle system emitter generation: Same as before, an emitter is created for believable leaves placement
 * (0%) twig creation: node (or operator ?) for twig and leaves creation, that can be used in the tree particle system
-* (0%) material: updating the material system of the previous versions
+* (90%) material: updating the material system of the previous versions
 
 
 * #### Fast: The tree generation is now more than 10x faster !
