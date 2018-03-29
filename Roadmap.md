@@ -8,13 +8,13 @@
 * (100%) Grow node: make branches grow for a number of iterations, or until a certain radius is reached
 * (100%) The grow node comes with pruning, which allows to reduce the density of branches, and parameters to adjust the shape of the tree
 * (100%) Armature: An armature can be generated to animate the tree
-* (90%) Fast wind: Fast method that uses curves modifiers to simulate wind
-* (90%) Physical wind: physical simulation of wind
+* (100%) Fast wind: Fast method that uses curves modifiers to simulate wind
+* (100%) Physical wind: physical simulation of wind
 * (100%) Preview mode: build the tree with curves, which can allow real time tweaking
 * (100%) Final mode: build tree with geometry, the tree is subdivided according to each branch's radius
 * (100%) particle system emitter generation: Same as before, an emitter is created for believable leaves placement
-* (0%) twig creation: node (or operator ?) for twig and leaves creation, that can be used in the tree particle system
-* (90%) material: updating the material system of the previous versions
+* (90%) twig creation: node (or operator ?) for twig and leaves creation, that can be used in the tree particle system
+* (100%) material: updating the material system of the previous versions
 
 
 * #### Fast: The tree generation is now more than 10x faster !
