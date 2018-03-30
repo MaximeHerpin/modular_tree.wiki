@@ -13,8 +13,9 @@
 * (100%) Preview mode: build the tree with curves, which can allow real time tweaking
 * (100%) Final mode: build tree with geometry, the tree is subdivided according to each branch's radius
 * (100%) particle system emitter generation: Same as before, an emitter is created for believable leaves placement
-* (90%) twig creation: node (or operator ?) for twig and leaves creation, that can be used in the tree particle system
-* (100%) material: updating the material system of the previous versions
+* (100%) twig creation: node (or operator ?) for twig and leaves creation, that can be used in the tree particle system
+* (100%) material: updating the material system of the previous versions with procedural bark materials
+* (100%) color ramp sampler: operator to add colors to a color ramp node the same way substance designer does it
 
 
 * #### Fast: The tree generation is now more than 10x faster !
