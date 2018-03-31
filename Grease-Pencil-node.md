@@ -10,4 +10,12 @@ Creates a trunk and branches following grease pencil strokes.
 
 # Update Strokes Operator
 This operator moves and smooth the strokes so that they follow a tree-like structure.
+
+**Before:**
+
+![before](https://user-images.githubusercontent.com/15239308/38163179-dd17a25a-34ef-11e8-89bc-8581ddddfdc3.JPG)
+
+**After:**
+
+![after](https://user-images.githubusercontent.com/15239308/38163180-e014e9d6-34ef-11e8-80c9-f16e82a3bf6b.JPG)
  
