@@ -1,5 +1,8 @@
 The Build Tree node is the equivalent of the material output node in cycles. It take the resulting tree of all the nodes before, and creates a representation of it in the 3d view.
 
+https://user-images.githubusercontent.com/15239308/38163970-27a83d5e-34fd-11e8-8a46-2a7b40a5d092.PNG
+
+
 # Parameters
 
 * ## visualisation
