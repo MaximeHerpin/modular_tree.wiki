@@ -10,7 +10,7 @@
 
 ### Welcome to the Modular Tree add-on wiki!
 
-[Download the latest release](https://github.com/MaximeHerpin/modular_tree)
+[Download the latest release](https://github.com/MaximeHerpin/modular_tree/releases)
 
 [See the feature roadmap](https://github.com/MaximeHerpin/modular_tree/wiki/Roadmap)
 
