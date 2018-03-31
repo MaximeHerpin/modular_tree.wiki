@@ -18,7 +18,10 @@
 
 [Documentation](https://github.com/MaximeHerpin/modular_tree/wiki/Documentation)
 
-[Donate](https://www.paypal.me/mherpin)
+## Donate
+If you like the addon and want to support me and the adoon, you can [donate on paypal](https://www.paypal.me/mherpin)
+
+
 ***
 
 ### Developer pages
