@@ -1,0 +1,1 @@
+A tree function takes a tree as input and applies a transformation to it, making the extremities grow, or adding splits.
