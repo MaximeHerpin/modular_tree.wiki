@@ -1,9 +1,6 @@
-* Click on the green **"Clone or download"** button on the [main page](https://github.com/MaximeHerpin/modular_tree)
-* Select **"Download ZIP"**
-* Open Blender's addon user preferences (*File > User Preferences > Add-ons*)
-* Click the **"Install from File..."** button at the bottom of the user prefs window
-* Navigate to the downloaded zip file
-* Click the **"Install from File..."** button at the top and wait for Blender to install it
-* Click the checkbox for the add-on to enable it
-
-Your done! Go to *Tools > Tree > Make Tree* to begin forging trees!
+1. Download the latest release from the [release page](https://github.com/MaximeHerpin/modular_tree/releases).
+2. Open Blender and go to the **user preferences** in the **addon** tab.
+3. Click the **"Install from File..."** button at the bottom of the user prefs window.
+4. Navigate to the downloaded zip file.
+5. Click the **"Install from File..."** button at the top and wait for Blender to install it.
+6. Click the checkbox for the add-on to enable.
