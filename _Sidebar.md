@@ -1,5 +1,5 @@
 * # [Home](https://github.com/MaximeHerpin/modular_tree/wiki)
-* ## [Instalation](https://github.com/MaximeHerpin/modular_tree/wiki/Node-Workflow)
+* ## [Instalation](https://github.com/MaximeHerpin/modular_tree/wiki/Installation-Instructions)
 * ## [Interface](https://github.com/MaximeHerpin/modular_tree/wiki/Interface)
 * ## Nodes
   * ### [Inputs](https://github.com/MaximeHerpin/modular_tree/wiki/Inputs)
