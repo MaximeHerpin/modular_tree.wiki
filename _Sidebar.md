@@ -8,3 +8,4 @@
   * ### [Tree funtions](https://github.com/MaximeHerpin/modular_tree/wiki/Tree-functions)
     * [Split node](https://github.com/MaximeHerpin/modular_tree/wiki/Split-Node)
     * [Grow node](https://github.com/MaximeHerpin/modular_tree/wiki/Grow-node)
+  * ### [Build Tree node](https://github.com/MaximeHerpin/modular_tree/wiki/Build-Tree-node)
