@@ -1,3 +1,5 @@
+![wind panel](https://user-images.githubusercontent.com/15239308/38165875-0ddb51cc-351b-11e8-8687-b058e0ac5366.png)
+
 As the title suggests, this page will cover wind simulation.
 
 There are two types of wind in the addon, a fast one, and a physical one.
