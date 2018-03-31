@@ -7,8 +7,8 @@ The split node takes a tree, and replaces each segment of branch by a split with
 ![split node](https://user-images.githubusercontent.com/15239308/38163324-705647ae-34f2-11e8-9e42-86b65a27ec6d.png)
 
 # Parameters
-* proba: Probability of replacing a branch by a split.
-* split_angle: Angle between the branch branch direction and the secondary split direction.
-* spin: Rotation between each split.
-* head_size: Size of the secondary branch compared to the main one.
-* offset: Number of branches that wont be split before the first split occurs.
+* **proba**: Probability of replacing a branch by a split.
+* **split_angle**: Angle between the branch branch direction and the secondary split direction.
+* **spin**: Rotation between each split.
+* **head_size**: Size of the secondary branch compared to the main one.
+* **offset**: Number of branches that wont be split before the first split occurs.
