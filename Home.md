@@ -18,6 +18,7 @@
 
 [Documentation](https://github.com/MaximeHerpin/modular_tree/wiki/Documentation)
 
+[Donate](paypal.me/mherpin)
 ***
 
 ### Developer pages
