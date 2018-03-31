@@ -16,5 +16,3 @@ The beauty of this process is that the tree functions can be stacked any number 
   * ### [Split node](https://github.com/MaximeHerpin/modular_tree/wiki/Split-Node)
   * ### [Grow node](https://github.com/MaximeHerpin/modular_tree/wiki/Grow-node)
 * ## [Build Tree node](https://github.com/MaximeHerpin/modular_tree/wiki/Build-Tree-node)
-# [Tools](https://github.com/MaximeHerpin/modular_tree/wiki/Tree-Tools)
-* ## [Wind](https://github.com/MaximeHerpin/modular_tree/wiki/Wind)
