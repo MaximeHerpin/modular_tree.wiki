@@ -1,1 +1,8 @@
 They are a set of operators used to import the procedural bark materials, create twigs, and modify the tree after its generation.
+
+
+* [Wind](https://github.com/MaximeHerpin/modular_tree/wiki/Wind)
+* Materials
+* Displace Tree
+* Twig
+* Color ramp sampler
