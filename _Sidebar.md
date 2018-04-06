@@ -1,7 +1,7 @@
 * # [Home](https://github.com/MaximeHerpin/modular_tree/wiki)
 * ## [Instalation](https://github.com/MaximeHerpin/modular_tree/wiki/Installation-Instructions)
 * ## [Interface](https://github.com/MaximeHerpin/modular_tree/wiki/Interface)
-* ## Nodes
+* ## [Nodes](https://github.com/MaximeHerpin/modular_tree/wiki/Introduction-to-nodes)
   * ### [Inputs](https://github.com/MaximeHerpin/modular_tree/wiki/Inputs)
     * [Trunk node](https://github.com/MaximeHerpin/modular_tree/wiki/Trunk-node)
     * [Grease Pencil node](https://github.com/MaximeHerpin/modular_tree/wiki/Grease-Pencil-node)
