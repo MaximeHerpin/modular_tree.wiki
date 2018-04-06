@@ -3,6 +3,6 @@ They are a set of operators used to import the procedural bark materials, create
 
 * [Wind](https://github.com/MaximeHerpin/modular_tree/wiki/Wind)
 * [Materials](https://github.com/MaximeHerpin/modular_tree/wiki/Materials)
-* Displace Tree
+* [Displace Tree](https://github.com/MaximeHerpin/modular_tree/wiki/Displace-Tree)
 * Twig
 * Color ramp sampler
