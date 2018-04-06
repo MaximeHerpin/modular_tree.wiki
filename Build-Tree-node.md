@@ -67,7 +67,7 @@ Any decent tree deserves leafs or twigs, unfortunately the blender hair particle
 There are three parameters controlling the particle emitter.
 * **max_radius**: All branches that have a smaller radius than the parameter will be able to instantiate a particle.
 * **particle_proba**: Probability for each branch to instantiate a particle.
-* **dupli_object**: The twig or leaf object to instantiate. To create a twig, refer to this page.
+* **dupli_object**: The twig or leaf object to instantiate. To create a twig, refer to [this page](https://github.com/MaximeHerpin/modular_tree/wiki/Twig).
 
 ## Material
-Choose the material to apply on the tree. To use the procedural bark materials, refer to this page.
+Choose the material to apply on the tree. To import the procedural bark materials, refer to [this page](https://github.com/MaximeHerpin/modular_tree/wiki/Materials).
