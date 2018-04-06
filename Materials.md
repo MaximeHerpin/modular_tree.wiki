@@ -4,3 +4,4 @@ Those materials use procedural textures only, which means that they are not boun
 To import materials into your scene, just press the **Import Bark Materials** operator in the Tools panel under the tree category.
 
 
+![bark materials example](https://user-images.githubusercontent.com/15239308/38427501-afd52938-39b9-11e8-8779-0c8a6d4cf27e.jpg)
